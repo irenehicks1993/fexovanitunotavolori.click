@@ -1,0 +1,43 @@
+@charset "utf-8";
+
+@import url("ajax/libs/intl-tel-input/23.0.10/css/intlTelInput.css");
+
+:root { --mainColor: #121534; --text: #fff; --input-color: #000; --valid-input-color: #000; }
+
+#main-form { border: 2px solid var(--mainColor); border-radius: 16px; max-width: 560px; margin: 0px auto; font-family: Arial; box-shadow: rgba(0, 0, 0, 0.19) 3px 3px 6px; }
+
+.form-auth { max-width: 400px; margin: 0px auto; padding: 0px 40px 40px; box-sizing: border-box; }
+
+.form-title { text-align: center; padding: 30px 15px; font-size: 30px; background: var(--mainColor); color: var(--text); text-transform: uppercase; margin: 30px 0px; line-height: 1.2; letter-spacing: 2px; }
+
+@media (max-width: 767px) {
+  .form-title { font-size: 24px; }
+}
+
+#main-form input { font-size: 16px; margin-bottom: 16px; width: 100%; padding: 12px 15px; box-sizing: border-box; border: 1px solid var(--mainColor); border-radius: 4px; color: var(--input-color); line-height: 1; box-shadow: rgba(0, 0, 0, 0.19) 3px 3px 6px; font-family: Arial; background: rgb(255, 255, 255); }
+
+#main-form input:focus { outline: 1px solid var(--mainColor); }
+
+.bazuka-btn { background: var(--mainColor); color: var(--text); width: 100%; padding: 14px; font-weight: 700; font-size: 16px; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; cursor: pointer; text-transform: uppercase; border-radius: 4px; font-family: Arial; letter-spacing: 1px; box-shadow: rgba(0, 0, 0, 0.19) 3px 3px 6px; }
+
+input.error { position: relative; margin-bottom: 5px !important; background: rgba(255, 0, 0, 0.125) !important; color: var(--valid-input-color) !important; }
+
+input.error::placeholder { color: rgb(0, 0, 0); }
+
+label.error { font-family: Arial; color: red; font-size: 14px; text-align: center; font-weight: 600; margin-bottom: 10px; display: block; }
+
+.phone + label.error { margin: 5px 0px 0px !important; }
+
+input.valid { background: rgba(0, 239, 0, 0.19) !important; color: var(--valid-input-color) !important; }
+
+.iti--separate-dial-code { max-width: 100%; width: 100%; margin-bottom: 16px; padding: 0px !important; }
+
+.iti__selected-country { padding-right: 13px; border-radius: 4px 0px 0px 3px; background: rgb(225, 225, 225) !important; height: 42px !important; }
+
+.iti__selected-dial-code { color: rgb(0, 0, 0); }
+
+.iti__country-container { pointer-events: none; }
+
+.iti { width: 100%; margin-bottom: 20px; }
+
+.iti__arrow { display: none; }
